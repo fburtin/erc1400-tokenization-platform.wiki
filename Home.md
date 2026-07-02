@@ -107,7 +107,8 @@ RegulatoryReport
 </body>
 </html>
 
-<img width="1325" height="875" alt="image" src="https://github.com/user-attachments/assets/4db34ac1-2187-4832-9718-ebf4754d244d" />
+<img width="1282" height="801" alt="tokenization_permission_api - tokenization_permission_api - public - Token" src="https://github.com/user-attachments/assets/ed981c69-f3e8-48c8-9f86-3688d1fcfc0c" />
+
 
 
 Swagger UI:
