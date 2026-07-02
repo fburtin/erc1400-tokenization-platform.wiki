@@ -1,4 +1,5 @@
 Welcome to the erc1400-tokenization-platform wiki!
 
-<img width="1144" height="899" alt="image" src="https://github.com/user-attachments/assets/fabcca25-415b-4d75-8254-73325c3ad869" />
+<img width="1141" height="896" alt="image" src="https://github.com/user-attachments/assets/057cf74a-8a92-4b7c-8031-54ddcf0da6d0" />
+
 
